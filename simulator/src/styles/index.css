@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Orbitron:wght@500;700;900&display=swap');
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background-color: #0a0a0f;
+  color: #f5f5f7;
+  font-family: 'Inter', sans-serif;
+  user-select: none;
+}
+
+.font-orbitron {
+  font-family: 'Orbitron', sans-serif;
+}
+
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  width: 100vw;
+}
+
+.road-view-container {
+  flex: 4;
+  position: relative;
+  background: #1c1c1e;
+  overflow: hidden;
+}
+
+.road-view-container.night {
+  background: #05051a;
+}
+
+.panel-container {
+  flex: 6;
+  background: #16161f;
+  border-top: 2px solid #333;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  box-shadow: 0 -10px 30px rgba(0,0,0,0.5);
+}
+
+.gauge-canvas {
+  filter: drop-shadow(0 0 10px rgba(0, 212, 255, 0.2));
+}
+
+.alert-panel {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  z-index: 100;
+}
+
+.alert-card {
+  background: rgba(255, 59, 48, 0.2);
+  border: 1px solid #ff3b30;
+  color: #ff3b30;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: bold;
+  animation: slideIn 0.3s ease-out, flash 1s infinite alternate;
+  box-shadow: 0 0 15px rgba(255, 59, 48, 0.3);
+}
+
+@keyframes slideIn {
+  from { transform: translateX(100%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+@keyframes flash {
+  from { opacity: 0.8; }
+  to { opacity: 1; box-shadow: 0 0 25px rgba(255, 59, 48, 0.6); }
+}
+
+.trip-info {
+  background: #111118;
+  padding: 15px;
+  border-radius: 12px;
+  border: 1px solid #333;
+  width: 200px;
+  font-size: 14px;
+}
+
+.trip-info-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.trip-info-label {
+  color: #8e8e93;
+}
+
+.trip-info-value {
+  color: #00d4ff;
+  font-weight: bold;
+}
