@@ -124,3 +124,30 @@ MIT License — see [LICENSE](LICENSE) file.
 <div align="center">
 Built by [Khaled Noaman](https://github.com/KHALEDNOAMAN) — Computer Engineering Student 🚀
 </div>
+
+
+## Overview
+Real-time vehicle telemetry monitoring with gauges, GPS, and a racing simulator
+
+## Features
+- Speed/RPM/fuel gauges
+- GPS tracking
+- Engine diagnostics
+- Racing simulator game
+
+## Tech Stack
+TypeScript, React, ESP32 (C++), WebSocket, Chart.js
+
+## How It Works
+ESP32 reads sensors (OBD-II, GPS) -> WebSocket -> React dashboard displays gauges
+
+## Project Structure
+- irmware/ (src/main.cpp, sensors/, comms/)
+- simulator/ (src/pages/, components/)
+- docs/
+
+## Future
+Mobile app, CAN bus decoder, trip history, ML anomaly detection
+
+## Screenshots
+[ASCII Mockup of Gauge Dashboard]
